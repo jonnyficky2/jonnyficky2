@@ -27,7 +27,7 @@
 ### Tech I use
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,py,flask,sqlite,php,codeigniter,git&perline=10" alt="React, TypeScript, Vite, Tailwind, Python, Flask, SQLite, PHP, CodeIgniter, Git" />
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,py,flask,sqlite,php,git&perline=10" alt="React, TypeScript, Vite, Tailwind, Python, Flask, SQLite, PHP, CodeIgniter, Git" />
 </p>
 
 <div align="center">
